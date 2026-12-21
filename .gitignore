@@ -1,0 +1,11 @@
+# The book is copyrighted: keep it on this computer only
+*.pdf
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# macOS and editor files
+.DS_Store
+.vscode/
