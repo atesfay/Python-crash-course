@@ -11,7 +11,7 @@ print(bicycles[-2])                   # redline (second from the end)
 
 # Lists - Using an Item Like Any Other Variable
 print(bicycles[0].title())            # Trek
-print(f"My first bicycle was a {bicycles[0].title()}.")
+print("My first bicycle was a {bicycles[0].title()}.")
 
 # Lists - Length
 print(len(bicycles))                  # 4
@@ -79,7 +79,7 @@ fruits = ["apple", "banana", "cherry"]
 try:
     print(fruits[3])
 except IndexError as error:
-    print(f"IndexError: {error}")     # IndexError: list index out of range
+    print("IndexError: {error}")     # IndexError: list index out of range
 
 # fruits[-1] always gives the last item, unless the list is empty
 print(fruits[-1])                     # cherry
