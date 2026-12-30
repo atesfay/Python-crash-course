@@ -1,0 +1,16 @@
+# 5-9. No Users
+# Start with 5-8, and add a test for an empty list of users.
+
+# The list is empty, so the else block at the end runs.
+usernames = []
+if usernames:
+    for username in usernames:
+        if username == "admin":
+            print("Hello admin, would you like to see a status report?")
+        else:
+            print(f"Hello {username.title()}, thank you for logging in again.")
+else:
+    print("We need to find some users!")
+
+# OUTPUT
+# We need to find some users!
